@@ -8,7 +8,7 @@
                 </h2>
 
                 <p class="skills__description">
-                    Veja na íntegra quais habilidades possuo e atuo, para desenvolver os meus projetos.
+                    As tecnologias que uso no dia a dia para desenvolver lojas, interfaces e projetos pessoais.
                 </p>
 
                 <a href="#projects" class="button">Ver Projetos</a>
@@ -17,14 +17,16 @@
             <div class="skills__content">
                 <ol class="skills__group">
                     <li class="skills__item">HTML & SCSS</li>
-                    <li class="skills__item">Javascript</li>
+                    <li class="skills__item">JavaScript</li>
                     <li class="skills__item">TypeScript</li>
-                    <li class="skills__item">VueJS</li>
+                    <li class="skills__item">Vue 3 & Pinia</li>
                 </ol>
 
                 <ol class="skills__group" start="5">
                     <li class="skills__item">Git & GitHub</li>
-                    <li class="skills__item">Estudando React</li>
+                    <li class="skills__item">Bootstrap & Webpack</li>
+                    <li class="skills__item">IA aplicada (MCP, RAG)</li>
+                    <li class="skills__item">React & Next.js <small>(estudando)</small></li>
                 </ol>
             </div>
         </div>

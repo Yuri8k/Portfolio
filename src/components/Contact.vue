@@ -59,7 +59,7 @@ export default {
 
       emailjs.sendForm('service_bltvn57', 'template_povv9k9', '#contact--form', 'ZZtw7IUkOOJWGDsu6')     
       .then(() => {
-          contactMessage.textContent = 'Mensagem enviado com sucesso!'
+          contactMessage.textContent = 'Mensagem enviada com sucesso!'
 
           setTimeout(() => {
             contactMessage.textContent = ''

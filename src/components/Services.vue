@@ -28,8 +28,8 @@
 
                 <p class="services__description">
                     Participação e experiência em métodos de desenvolvimento
-                    ágeis, fazemos o uso de Scrumban no desenvolvimento de
-                    funcionalidades e Kanban na criação de novas lojas
+                    ágeis: Scrumban no desenvolvimento de
+                    funcionalidades e Kanban na criação de novas lojas.
                 </p>
             </article>
 
@@ -39,9 +39,9 @@
                 <h2 class="services__title">Criação</h2>
 
                 <p class="services__description">
-                    Criação do front-end de mais de 50 lojas de e-commerce,
-                    utlizando sass, javascript, django, bootstrap, webpack, VueJS entre outros,
-                    e Desenvolvimento de novas funcionalidades
+                    Criação do front-end de mais de 100 lojas de e-commerce,
+                    utilizando Sass, JavaScript, Django, Bootstrap, Webpack, VueJS, entre outros,
+                    além do desenvolvimento de novas funcionalidades.
                 </p>
             </article>
         </div>

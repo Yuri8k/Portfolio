@@ -8,10 +8,10 @@
 
           <h1 class="home__title">Yuri Oliveira</h1>
 
-          <h3 class="home__educatiion">Front-end Developer</h3>
+          <h3 class="home__educatiion">Front-end Developer · E-commerce & IA aplicada</h3>
 
           <h3 class="home__description">
-            Desenvolvedor front-end, criação de interfaces de usuário cativantes, funcionais e responsivas, utlizando sass, javascript, VueJS, entre outros.
+            Crio lojas virtuais do zero e mantenho lojas em produção. Já são mais de 100 lojas desenvolvidas com Vue, JavaScript e Sass, usando IA aplicada (MCP, RAG e skills) para entregar mais rápido, sem abrir mão de revisar o código.
           </h3>
 
           <a href="#contact" class="button">Vamos conversar</a>

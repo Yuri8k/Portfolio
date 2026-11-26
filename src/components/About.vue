@@ -7,13 +7,12 @@
         <h2 class="section__title">Sobre  Mim</h2>
 
         <p class="about__description">
-          Como desenvolvedor front-end, minha paixão é criar interfaces de usuário cativantes e
-          funcionais. Com habilidades em sass, javascript, VueJS, VueEX entre outros,
-          transformo designs em experiências interativas e responsivas. Trabalho em estreita
-          colaboração com designers e desenvolvedores back-end para garantir uma integração perfeita
-          entre o visual e a funcionalidade dos aplicativos web. Além disso, estou
-          sempre atualizado com as mais recentes tecnologias e tendências do setor para oferecer
-          soluções inovadoras que proporcionem uma experiência de usuário excepcional.
+          Sou desenvolvedor front-end e transformo designs em interfaces interativas e responsivas.
+          No trabalho, já desenvolvi mais de 100 lojas de e-commerce, do mockup ou Figma até a
+          loja funcionando, e mantenho lojas em produção com correções, melhorias e novas features.
+          Uso um fluxo próprio de IA aplicada ao desenvolvimento, com MCP, RAG, skills e regras
+          personalizadas. Trabalho com Vue, JavaScript, TypeScript e Sass, e hoje estou
+          expandindo para React e Next.js.
         </p>
 
         <a href="#contact" class="button">contate-me</a>
